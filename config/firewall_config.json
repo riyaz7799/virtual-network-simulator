@@ -1,0 +1,5 @@
+[
+  { "action": "deny",  "protocol": "TCP", "source": "0.0.0.0/0", "dest_port": "22" },
+  { "action": "allow", "protocol": "TCP", "source": "0.0.0.0/0", "dest_port": "80" },
+  { "action": "allow", "protocol": "UDP", "source": "0.0.0.0/0", "dest_port": "53" }
+]
